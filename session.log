@@ -1,0 +1,2 @@
+tcopy ls   
+CONTRIBUTING.md  core  LICENSE  main.py  pyproject.toml  README.md  session.log  tests  utils

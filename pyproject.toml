@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tcopy"
+version = "0.1.0"
+authors = [
+  { name="AsmaNord", email="asmaelmokretar19@gmail.com" },
+]
+description = "A terminal clipboard helper for AI-assisted development"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "click",        # For CLI argument handling
+    "pyperclip",    # For cross-platform clipboard support
+]
+
+[project.scripts]
+tcpy = "tcopy.main:cli"
